@@ -1,0 +1,8 @@
+{
+  "icon": "Se7enZip_Aurora/icon.png",
+  "banner": "Se7enZip_Aurora/banner.png",
+  "screenshots": ["screenshots/01_browse_archive.png", "screenshots/02_extract_dialog.png"],
+  "requirements": ["RGH / JTAG or BadUpdate"],
+  "featured": false,
+  "download": ".xex"
+}
